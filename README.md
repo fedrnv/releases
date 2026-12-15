@@ -24,6 +24,9 @@ DAV Latest:
 
 https://github.com/fedrnv/releases/releases/tag/dav%2Flatest
 
+E-scan Latest
+https://github.com/fedrnv/releases/releases/tag/e-scan%2Flatest
+
 ## Release Structure
 
 Releases in this repository may be grouped by project-specific tags.
